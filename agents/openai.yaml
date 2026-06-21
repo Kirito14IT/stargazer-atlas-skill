@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stargazer Atlas Skill"
+  short_description: "Build GitHub stargazer atlas pages"
+  default_prompt: "Use $stargazer-atlas-skill to build a privacy-preserving GitHub stargazer atlas for my repository."
